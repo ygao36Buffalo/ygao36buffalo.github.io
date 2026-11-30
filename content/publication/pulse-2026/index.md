@@ -42,6 +42,9 @@ tags:
 - Multimodal Sensing
 - Sensorimotor Coordination
 - Wearable Computing
+links:
+- name: Project
+  url: https://scut-hai.github.io/PULSE/
 thumbnail_alt: "PULSE five-modality sensing setup with motion capture, sEMG, gaze tracking, IMUs, and finger-level pressure sensors."
 image:
   caption: "PULSE data collection setup."
