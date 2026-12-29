@@ -190,14 +190,6 @@
             <li>{{ . }}</li>
           {{- end }}
         </ul>
-        <h3>Paper Recognition</h3>
-        <ul class="clean-list">
-          {{- range $paper := $pubs }}
-            {{- with .Params.awards }}
-              <li><a href="{{ $paper.RelPermalink }}">{{ $paper.Params.short_title | default $paper.Title }}</a> · {{ delimit . ", " }}</li>
-            {{- end }}
-          {{- end }}
-        </ul>
       </div>
     </section>
 

@@ -337,10 +337,6 @@ main > .section:first-child {
   font-size: 1.05rem;
 }
 
-.section-body ul + h3 {
-  margin-top: 20px;
-}
-
 .section-body p:last-child,
 .opening-content p:last-child,
 .project-card p:last-child {
