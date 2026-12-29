@@ -18,4 +18,8 @@ sections:
       date_format: 'January 2006'
       # Education or Experience section first?
       is_education_first: false
+  - block: markdown
+    content:
+      title: Personal Honors
+      text: Selected for the Guangzhou Innovation and Entrepreneurship Young Top Talent Program.
 ---

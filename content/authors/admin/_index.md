@@ -86,6 +86,7 @@ academic_service:
 
 honors:
   - Shanghai Leading Talent (Overseas) Program
+  - Guangzhou Innovation and Entrepreneurship Young Top Talent Program
   - Zijiang Young Scholar, East China Normal University
 ---
 
