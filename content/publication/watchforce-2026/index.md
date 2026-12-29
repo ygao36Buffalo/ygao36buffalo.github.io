@@ -1,5 +1,6 @@
 ---
 title: 'WatchForce: Wrist-worn PPG and IMU sensing for hand force estimation'
+draft: true
 authors:
 - Lingde Hu
 - Wenbo Zhang
