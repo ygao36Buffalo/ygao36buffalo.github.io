@@ -13,9 +13,9 @@ openings: |-
 
 research:
   - title: Wearable Intelligence
-    text: I use wearable sensing to study how people’s behavior and physiological states change in daily life.
+    text: Wearable sensing of everyday behavior and physiological states
   - title: Embodied Intelligence
-    text: I explore how intelligent agents perceive the physical world and adapt their actions as conditions change.
+    text: Perception and adaptive action in the physical world
   - title: Human-Centered AI
-    text: I design AI interactions that meet people’s needs while keeping them in control.
+    text: Human needs, agency, and control in interactions with AI
 ---
