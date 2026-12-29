@@ -3,7 +3,8 @@ title: "HMotionGPT: Aligning Hand Motions and Natural Language for Activity Unde
 summary: "An open-source multimodal framework that aligns smart-ring IMU signals with natural language for hand-centric activity understanding."
 date: 2026-04-07
 layout: external-redirect
-external_link: https://github.com/SCUT-HAI/HMotionGPT
+external_link: https://scut-hai.github.io/HMotionGPT/
+url_code: https://github.com/SCUT-HAI/HMotionGPT
 tags:
   - Open Source
   - Wearable Computing
@@ -47,6 +48,7 @@ The aligned model supports several forms of activity understanding, from recogni
 
 ## Resources
 
+- [HMotionGPT project page](https://scut-hai.github.io/HMotionGPT/)
 - **Open-Source Code:** [SCUT-HAI/HMotionGPT on GitHub](https://github.com/SCUT-HAI/HMotionGPT)
 - **Paper:** [ACM Digital Library](https://dl.acm.org/doi/10.1145/3810222)
 - **License:** [MIT License](https://github.com/SCUT-HAI/HMotionGPT/blob/main/LICENSE)

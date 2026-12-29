@@ -11,7 +11,7 @@ authors:
 date: "2026-07-02"
 publication_types:
 - "paper-conference"
-publication: "*Findings of the Association for Computational Linguistics: ACL 2026 (ACL 2026 Findings)*"
+publication: "*Findings of the Association for Computational Linguistics: ACL 2026 (ACL 2026 Findings)*, pp. 13501–13528"
 doi: "10.18653/v1/2026.findings-acl.661"
 thumbnail_alt: "AICA-Bench examples of emotion understanding, emotion reasoning, and emotion-guided content generation."
 image:
@@ -30,7 +30,6 @@ author_notes:
 - ""
 - ""
 - "Corresponding author"
-publishDate: "2026-01-01T00:00:00Z"
 abstract: "AICA-Bench evaluates affective image understanding, emotion reasoning, and emotion-guided content generation. An evaluation of 23 vision-language models reveals weaknesses in emotion-intensity calibration and open-ended descriptions. Grounded Affective Tree prompting combines visual scaffolding with hierarchical reasoning to address these gaps without model training."
 tags:
 - "ACL"

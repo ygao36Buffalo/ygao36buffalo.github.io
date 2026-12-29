@@ -2,6 +2,10 @@
 {{ $page := .page }}
 {{ $link := "" }}
 {{ $doi := $page.Params.doi | default "" }}
+{{ $doi_link := "" }}
+{{ with $doi }}
+  {{ $doi_link = printf "https://doi.org/%s" . }}
+{{ end }}
 {{ $official_link := "" }}
 {{ $official_label := "" }}
 {{ if strings.HasPrefix $doi "10.1145/" }}
@@ -50,6 +54,11 @@
 <a class="hb-attachment-link {{ if $is_list }}hb-attachment-small{{else}}hb-attachment-large{{end}}" href="{{ .RelPermalink }}" target="_blank" data-filename="{{ .RelPermalink }}">
   {{ partial "functions/get_icon" (dict "name" "document-duplicate" "attributes" "style=\"height: 1em\" class='inline-block'") }}
   {{ i18n "btn_cite" }}
+</a>
+{{ end }}
+{{ with $doi_link }}
+<a class="hb-attachment-link {{ if $is_list }}hb-attachment-small{{else}}hb-attachment-large{{end}}" href="{{ . }}" target="_blank" rel="noopener">
+  DOI
 </a>
 {{ end }}
 {{ with $official_link }}
@@ -174,10 +183,6 @@
     {{ end }}
   {{ else if in (slice "http" "https") $scheme }}
     {{ $target = "target=\"_blank\" rel=\"noopener\"" }}
-  {{ end }}
-  {{ $doi_link := "" }}
-  {{ with $doi }}
-    {{ $doi_link = printf "https://doi.org/%s" . }}
   {{ end }}
   {{ $is_official_duplicate := or (eq $link $official_link) (eq $link $doi_link) }}
   {{ if not $is_official_duplicate }}

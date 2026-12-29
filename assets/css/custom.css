@@ -1,0 +1,16 @@
+/* Keep the theme's tag and resource links readable on narrow detail pages. */
+article main .flex:has(> a[href^="/tags/"]) {
+  flex-wrap: wrap;
+  row-gap: 0.5rem;
+}
+
+article main .hb-attachment-link {
+  margin-inline-end: 0.5rem;
+}
+
+@media (max-width: 640px) {
+  .page-body:has(.view-citation) {
+    padding-inline: 1rem;
+    overflow-wrap: anywhere;
+  }
+}

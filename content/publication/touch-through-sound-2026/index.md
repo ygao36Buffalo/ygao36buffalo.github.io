@@ -12,10 +12,9 @@ authors:
 corresponding_authors:
 - "Yang Gao"
 date: "2026-04-13"
-publishDate: '2026-01-01T00:00:00Z'
 publication_types:
 - "paper-conference"
-publication: "*Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems (CHI 2026 Extended Abstracts)*"
+publication: "*Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems (CHI 2026 Extended Abstracts)*, Article 676"
 doi: "10.1145/3772363.3798554"
 abstract: "Touch Through Sound modulates contact audio according to touch dynamics and delivers it through a ring-mounted speaker near the fingertip. A six-participant study found that action-contingent synthesis improved action–sound congruency and ring-mounted output improved spatial congruency, with the combination producing the most realistic material impressions."
 tags:

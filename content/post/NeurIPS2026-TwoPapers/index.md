@@ -18,5 +18,5 @@ tags:
 
 We are excited to share that two of our papers have been accepted to **NeurIPS 2026**:
 
-- **PULSE: A Synchronized Five-Modality Dataset for Sensorimotor Coordination in Long-Horizon Daily Activities** — **ED Track, Spotlight**.
-- **Trading Sensing for Structure: Sparse IMU-EMG Fingertip Force Estimation via Neuro-inspired Structured Modeling** — **Main Track, Poster**.
+- [**PULSE: A Synchronized Five-Modality Dataset for Sensorimotor Coordination in Long-Horizon Daily Activities**]({{< relref "publication/pulse-2026" >}}) — **ED Track, Spotlight**.
+- [**Trading Sensing for Structure: Sparse IMU-EMG Fingertip Force Estimation via Neuro-inspired Structured Modeling**]({{< relref "publication/nism-2026" >}}) — **Main Track, Poster**.

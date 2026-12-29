@@ -11,10 +11,9 @@ authors:
 - "Yang Gao"
 - "Zhanpeng Jin"
 date: "2026-04-13"
-publishDate: '2026-01-01T00:00:00Z'
 publication_types:
 - "paper-conference"
-publication: "*Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems (CHI 2026 Extended Abstracts)*"
+publication: "*Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems (CHI 2026 Extended Abstracts)*, Article 254"
 doi: "10.1145/3772363.3798656"
 abstract: "EmoType-Zero translates emotional cues in speech into expressive typography through geometry, texture, and motion. A co-design study with nine participants informed the design space, followed by an evaluation with 25 participants. Results reveal a trade-off between emotional fidelity and text legibility, with subtle geometric changes preferred for everyday messaging."
 tags:

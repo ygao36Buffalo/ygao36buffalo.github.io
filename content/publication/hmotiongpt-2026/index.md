@@ -14,15 +14,16 @@ authors:
 - "Zhichao Huang"
 - "Zhanpeng Jin"
 date: "2026-06-15"
-publishDate: '2026-01-01T00:00:00Z'
 publication_types:
 - "article-journal"
-publication: "*Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (PACM IMWUT / UbiComp 2026)*"
+publication: "*Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT)*, 10(2), Article 37 (2026)"
 abstract: HMotionGPT studies how smart-ring motion signals can be aligned with natural language to support activity understanding. The work explores a language-grounded representation of hand motion, enabling wearable systems to reason about fine-grained activities through both sensor data and semantic descriptions. By connecting motion patterns from rings with textual knowledge, HMotionGPT points toward more interpretable and flexible wearable intelligence for everyday activity sensing.
 doi: "10.1145/3810222"
 links:
 - name: "ACM Digital Library"
   url: https://dl.acm.org/doi/10.1145/3810222
+- name: "Project"
+  url: https://scut-hai.github.io/HMotionGPT/
 - name: "Code"
   url: https://github.com/SCUT-HAI/HMotionGPT
 tags:

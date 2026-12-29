@@ -1,5 +1,5 @@
 ---
-hide_list_abstract: true
+list_summary: "PULSE aligns five types of sensor data at 100 Hz. Its 282 annotated daily-task recordings (S1–S8) contain 7,356 human-reviewed action segments."
 title: 'PULSE: A Synchronized Five-Modality Dataset for Sensorimotor Coordination in Long-Horizon Daily Activities'
 authors:
 - Wolin Liang
@@ -31,11 +31,9 @@ show_date_updated: false
 reading_time: false
 publication_types:
 - paper-conference
-publication: '*NeurIPS 2026, Evaluations and Datasets Track* (accepted; **Spotlight**)'
-awards:
-- Spotlight
+publication: '*NeurIPS 2026, Evaluations and Datasets Track* (**Spotlight**)'
 abstract: >-
-  Research on motor control shows that gaze, muscle activation, and tactile feedback are closely coupled in daily activities: the eyes often fixate on the next target before the hand arrives, and electromyographic activation precedes grip-force production by hundreds of milliseconds. However, existing human activity datasets typically cover only one or two sensing modalities and focus on short, isolated actions, limiting the evaluation of temporal cross-modal sensorimotor learning in long-horizon compositional tasks. We introduce PULSE (Physiological Unified Long-duration Synchronized Embodiment), a five-modality dataset collected with 100 Hz hardware synchronization: full-body optical motion capture including finger-joint motion, surface electromyography (sEMG), binocular eye tracking, wearable inertial measurement units (IMUs), and finger-level pressure arrays measuring quantitative grip force. The dataset includes 40 participants performing eight everyday scenarios, such as desk organization, parcel packing, and post-meal table clearing. Each scenario recording captures the continuous execution of a complete task, supplemented by a set of motion-primitive recordings. Of 304 task recordings (approximately 7.0 hours), 282 are densely annotated with 7,789 action segments, each labeled with a motion primitive, the hand used, the manipulated object, and a natural-language description with four paraphrases. We establish benchmarks for scenario and fine-grained action recognition, grasp-onset anticipation, robustness to missing modalities, tactile-driven grasp-state recognition, and cross-modal pressure prediction. We evaluate three backbone networks, nine fusion strategies, seven published baseline models, and task-specific models including SyncFuse and DailyActFormer. No single modality dominates across tasks: when used alone, sEMG performs best for grasp anticipation, whereas IMUs perform best for scenario recognition. Multimodal fusion remains challenging at the current data scale, leaving substantial room for improvement across benchmarks. The data, annotations, and baseline code are publicly available.
+  How do gaze, muscle activity, and grip force change as people handle objects? PULSE combines optical motion capture, surface electromyography, binocular eye tracking, wearable inertial measurements, and finger pressure from 40 volunteers. The streams are aligned using each device’s recorded start timestamp and resampled on a shared 100 Hz grid. The recordings span about 9.6 hours. Eight daily activities (S1–S8) account for 304 recordings and about 6.8 hours. Of these, 282 recordings contain 7,356 human-reviewed action segments after the v1.1 annotation review. A separate motion-primitive protocol (S9) adds 33 recordings and about 2.8 hours. The benchmarks test how well models recognize activities, anticipate grasp onset, and reconstruct missing signals.
 tags:
 - NeurIPS
 - Dataset
@@ -43,6 +41,14 @@ tags:
 - Sensorimotor Coordination
 - Wearable Computing
 links:
+- name: NeurIPS
+  url: https://neurips.cc/virtual/2026/poster/139681
+- name: arXiv
+  url: https://arxiv.org/abs/2611.39720
+- name: Dataset
+  url: https://huggingface.co/datasets/velvet-pine-22/PULSE
+- name: Code
+  url: https://huggingface.co/velvet-pine-22/PULSE-code
 - name: Project
   url: https://scut-hai.github.io/PULSE/
 thumbnail_alt: "PULSE five-modality sensing setup with motion capture, sEMG, gaze tracking, IMUs, and finger-level pressure sensors."

@@ -23,6 +23,7 @@
   <meta name="theme-color" content="#0b6f69">
   {{ hugo.Generator }}
   <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="icon" type="image/png" href="{{ (partial "functions/get_site_icon" 32).RelPermalink }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;850&display=swap" rel="stylesheet">
@@ -38,7 +39,7 @@
       <a href="#biography">Bio</a>
       <a href="#research">Research</a>
       <a href="#openings">Openings</a>
-      <a href="#publications">Publications</a>
+      <a href="#publications">Selected Publications</a>
       <a href="#projects">Projects</a>
       <a href="/gallery/">Gallery</a>
     </div>
@@ -47,14 +48,14 @@
   <header class="site-header">
     <section class="hero" aria-label="Profile">
       <div class="hero-copy">
-        <p class="eyebrow">Human-Centered AI · Wearable Intelligence · Human-Robot Interaction</p>
+        <p class="eyebrow">{{ delimit $author.Params.interests " · " }}</p>
         <h1>{{ $nameEn }} <span>{{ $author.Title }}</span></h1>
         <p class="hero-title">{{ $author.Params.role }}</p>
         {{- with index $author.Params.organizations 0 -}}
           <p class="hero-affiliation">{{ .name }}</p>
         {{- end -}}
         <div class="hero-summary" id="biography">
-          <p>Yang Gao is an Associate Professor in the School of Future Technology at South China University of Technology (SCUT). He is a member of the <a href="https://scuthcc.top/">Human-Centered AI Lab</a> within the School of Future Technology. Prior to his current role, he was a Research Professor at East China Normal University from September 2022 to August 2025 and a Postdoctoral Researcher at Northwestern University from 2021 to 2022. His research interests include Human-Computer Interaction, Human-Robot Interaction, Wearable Computing, and human-centered AI. He leads the Human-Computer Interaction group at SCUT. He has been selected for the Shanghai Leading Talent Program (Overseas Young Talents) and the Guangzhou Innovation and Entrepreneurship Young Top Talent Program, and serves as principal investigator of a Young Scientists Fund project supported by the National Natural Science Foundation of China. He currently serves as an Associate Editor of ACM IMWUT, a guest editor for special issues of multiple international journals, and an executive committee member of the CCF Technical Committees on Pervasive Computing and Human-Computer Interaction.</p>
+          {{ $author.Content }}
         </div>
         <div class="contact-list" aria-label="Contact information">
           <a href="mailto:gaoyang2025@scut.edu.cn">gaoyang2025 [AT] scut.edu.cn</a>
@@ -65,12 +66,12 @@
           {{- end -}}
         </div>
         <div class="hero-actions">
-          <a class="button primary" href="#publications">Publications</a>
+          <a class="button primary" href="#publications">Selected Publications</a>
           <a class="button" href="#openings">Openings</a>
-          <a class="button" href="/uploads/resume.pdf">CV</a>
+          <a class="button" href="/experience/">Experience</a>
         </div>
         <div class="metrics" aria-label="Site content summary">
-          <div><strong>{{ len $pubs }}</strong><span>Publications</span></div>
+          <div><strong>{{ len $pubs }}</strong><span>Selected Publications</span></div>
           <div><strong>{{ len $projects }}</strong><span>Projects</span></div>
           <div><strong>{{ len $posts }}</strong><span>News Updates</span></div>
         </div>
@@ -87,11 +88,10 @@
     <section class="section accent-section" id="openings">
       <div class="section-heading">
         <p class="eyebrow">Students</p>
-        <h2>Openings / Internship</h2>
+        <h2>Graduate Students &amp; Internships</h2>
       </div>
       <div class="opening-content">
-        <p>I am looking for self-motivated Ph.D. and Master's students with backgrounds in Artificial Intelligence, Robotics, Human-Computer Interaction, wearable systems, sensing hardware, or circuit design.</p>
-        <p>Interested students are welcome to contact me at <a href="mailto:gaoyang2025@scut.edu.cn">gaoyang2025 [AT] scut.edu.cn</a> with a brief research statement and CV.</p>
+        {{ .Params.openings | markdownify }}
       </div>
     </section>
 
@@ -115,6 +115,7 @@
           </li>
         {{- end -}}
       </ul>
+      <p class="section-link"><a href="/post/">View all news</a></p>
     </section>
 
     <section class="section compact-grid">
@@ -125,7 +126,7 @@
         </div>
         <ul class="clean-list">
           {{- range $author.Params.education -}}
-            <li><strong>{{ .area }}</strong>, {{ .institution }} <span>{{ dateFormat "2006" .date_start }}{{ with .date_end }}-{{ dateFormat "2006" . }}{{ end }}</span></li>
+            <li><strong>{{ .area }}</strong>, {{ .institution }} <span>{{ dateFormat "2006" .date_start }}{{ with .date_end }}–{{ dateFormat "2006" . }}{{ end }}</span></li>
           {{- end -}}
         </ul>
       </div>
@@ -137,9 +138,8 @@
         </div>
         <ul class="clean-list">
           {{- range $author.Params.work -}}
-            <li><strong>{{ .position }}</strong>, {{ .institution }} <span>{{ dateFormat "2006" .date_start }}{{ with .date_end }}-{{ dateFormat "2006" . }}{{ end }}</span></li>
+            <li><strong>{{ .position }}</strong>, {{ .company_name }} <span>{{ dateFormat "Jan 2006" .date_start }} – {{ with .date_end }}{{ dateFormat "Jan 2006" . }}{{ else }}Present{{ end }}</span></li>
           {{- end -}}
-          <li><strong>{{ $author.Params.role }}</strong>, South China University of Technology <span>2025-present</span></li>
         </ul>
       </div>
 
@@ -162,13 +162,42 @@
         <h2>Research Interests</h2>
       </div>
       <div class="section-body">
-        <p class="lead">My research lies at the intersection of Human-Computer Interaction and Ubiquitous Computing. I study how wearable sensing, physiological signals, motion data, and multimodal large language models can support activity understanding, intent inference, affect-aware interaction, and human-robot collaboration.</p>
-        <ul class="tag-list">
-          {{- range $author.Params.interests -}}
+        {{- range .Params.research }}
+          <h3>{{ .title }}</h3>
+          <p>{{ .text | markdownify }}</p>
+        {{- end }}
+      </div>
+    </section>
+
+    <section class="section split-section" id="service">
+      <div class="section-heading">
+        <h2>Academic Service</h2>
+      </div>
+      <ul class="clean-list">
+        {{- range $author.Params.academic_service }}
+          <li>{{ . | markdownify }}</li>
+        {{- end }}
+      </ul>
+    </section>
+
+    <section class="section split-section" id="honors">
+      <div class="section-heading">
+        <h2>Honors</h2>
+      </div>
+      <div class="section-body">
+        <h3>Personal Honors</h3>
+        <ul class="clean-list">
+          {{- range $author.Params.honors }}
             <li>{{ . }}</li>
-          {{- end -}}
-          <li>Wearable Computing</li>
-          <li>Affective Computing</li>
+          {{- end }}
+        </ul>
+        <h3>Paper Recognition</h3>
+        <ul class="clean-list">
+          {{- range $paper := $pubs }}
+            {{- with .Params.awards }}
+              <li><a href="{{ $paper.RelPermalink }}">{{ $paper.Params.short_title | default $paper.Title }}</a> · {{ delimit . ", " }}</li>
+            {{- end }}
+          {{- end }}
         </ul>
       </div>
     </section>
@@ -290,6 +319,9 @@
             <div>
               <h3><a href="{{ $projectURL }}"{{ if $isExternalProject }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .Title }}</a></h3>
               <p>{{ .Summary | plainify | truncate 180 }}</p>
+              {{ with .Params.url_code }}
+                <p><a href="{{ . }}" target="_blank" rel="noopener noreferrer">Source code</a></p>
+              {{ end }}
             </div>
           </article>
         {{- end -}}

@@ -23,3 +23,7 @@ mounts:
     target: layouts
   - source: assets
     target: assets
+  # Keep the template file in source control and out of the published site.
+  - source: static
+    target: static
+    excludeFiles: uploads/resume.pdf
