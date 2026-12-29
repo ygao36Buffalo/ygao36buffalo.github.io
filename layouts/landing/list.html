@@ -156,17 +156,16 @@
       </div>
     </section>
 
-    <section class="section split-section" id="research">
-      <div class="section-heading">
-        <p class="eyebrow">Research</p>
-        <h2>Research Interests</h2>
-      </div>
-      <div class="section-body">
+    <section class="section" id="research">
+      <h2 class="section-heading">Research Interests</h2>
+      <ul class="compact-grid research-areas">
         {{- range .Params.research }}
-          <h3>{{ .title }}</h3>
-          <p>{{ .text | markdownify }}</p>
+          <li>
+            <h3>{{ .title }}</h3>
+            <p>{{ .text }}</p>
+          </li>
         {{- end }}
-      </div>
+      </ul>
     </section>
 
     <section class="section split-section" id="service">

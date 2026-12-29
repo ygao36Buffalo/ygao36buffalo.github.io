@@ -658,6 +658,36 @@ main > .section:first-child {
   align-items: start;
 }
 
+.research-areas {
+  list-style: none;
+  align-items: stretch;
+}
+
+.research-areas li + li {
+  position: relative;
+}
+
+.research-areas li + li::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 -20px;
+  width: 1px;
+  background: var(--line);
+}
+
+.research-areas h3 {
+  color: var(--accent);
+  font-size: 1.12rem;
+  line-height: 1.3;
+}
+
+.research-areas p {
+  margin: 6px 0 0;
+  color: #344245;
+  line-height: 1.5;
+  text-wrap: balance;
+}
+
 .info-block {
   min-width: 0;
 }
@@ -717,6 +747,16 @@ main > .section:first-child {
   .split-section,
   .compact-grid {
     grid-template-columns: 1fr;
+  }
+
+  .research-areas {
+    gap: 28px;
+  }
+
+  .research-areas li + li::before {
+    inset: -14px 0 auto;
+    width: auto;
+    height: 1px;
   }
 
   .hero {
