@@ -37,7 +37,7 @@ Our approach uniquely combines physical kinematics modeling based on pressure da
 
 ## Media & Resources:
 
-*   **Paper:** [Full Paper (ACM DL)](`https://doi.org/10.1145/3699773`)
+*   **Paper:** [Full Paper (ACM DL)](https://doi.org/10.1145/3699773)
 
 ---
 Did you find this page helpful? Consider sharing it 🙌

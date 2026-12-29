@@ -36,67 +36,57 @@ profiles:
   - icon: academicons/google-scholar
     url: https://scholar.google.com/citations?user=F1set54AAAAJ&hl=en
   - icon: academicons/orcid
-    url: https://orcid.org/my-orcid?orcid=0000-0001-6811-0183
+    url: https://orcid.org/0000-0001-6811-0183
 
 interests:
-  - Human-Computer-Interaction
-  - Pervasive Computing
-  - Multi-modal LLM
-  - Human-Robot-Interaction
-
+  - Wearable Intelligence
+  - Human-Centered AI
+  - Embodied Intelligence & HRI
 
 education:
-  - area: PhD
+  - area: Doctoral studies
     institution: University at Buffalo, United States
     date_start: 2018-01-01
     date_end: 2021-06-01
 
-  - area: PhD
+  - area: Doctoral studies
     institution: Binghamton University, United States
     date_start: 2015-01-01
     date_end: 2017-12-31
 
   - area: MS
-    institution: Steven Institute of Technology, United States
+    institution: Stevens Institute of Technology, United States
     date_start: 2012-09-01
     date_end: 2014-06-01
 
   - area: BS
-    institution: UESTC, China
+    institution: University of Electronic Science and Technology of China
     date_start: 2008-09-01
     date_end: 2012-06-01
 
 work:
-  - position: Postdoc
-    institution: Northwestern University, United States
-    date_start: 2021-08-01
-    date_end: 2022-05-01
+  - position: Associate Professor
+    company_name: School of Future Technology, South China University of Technology, China
+    date_start: 2025-09-04
 
   - position: Research Professor
-    institution: East China Normal University, China
+    company_name: East China Normal University, China
     date_start: 2022-09-01
     date_end: 2025-08-13
 
+  - position: Postdoctoral Fellow
+    company_name: Northwestern University, United States
+    date_start: 2021-08-01
+    date_end: 2022-05-01
 
+academic_service:
+  - Associate Editor of ACM IMWUT and guest editor for journal special issues.
+  - Executive committee member of the China Computer Federation (CCF) Technical Committee on Ubiquitous Computing.
+  - Co-organizer of the [WearAgent workshop](/post/wearagent2026-workshop/) at UbiComp/ISWC 2026 and the [Guangzhou stop of the CCF Ubiquitous Computing China Tour](/post/ccf-ubiquitous-computing-guangzhou2026/).
 
-
-# Awards.
-#   Add/remove as many awards below as you like.
-#   Only `title`, `awarder`, and `date` are required.
-#   Begin multi-line `summary` with YAML's `|` or `|2-` multi-line prefix and indent 2 spaces below.
-# awards:
-#   - title: Neural Networks and Deep Learning
-#     url: https://www.coursera.org/learn/neural-networks-deep-learning
-#     date: '2023-11-25'
-#     awarder: Coursera
-#     icon: coursera
-#     summary: |
-#       I studied the foundational concept of neural networks and deep learning. By the end, I was familiar with the significant technological trends driving the rise of deep learning; build, train, and apply fully connected deep neural networks; implement efficient (vectorized) neural networks; identify key parameters in a neural network’s architecture; and apply deep learning to your own applications.
- 
+honors:
+  - Shanghai Leading Talent (Overseas) Program
+  - Zijiang Young Scholar, East China Normal University
 ---
 
-## About Me
-
-Yang Gao is an Associate Professor in the School of Future Technology at South China University of Technology (SCUT). He is a member of the [Human-Centered AI Lab](https://scuthcc.top/) within the School of Future Technology. Prior to his current role, he was a Research Professor at East China Normal University from September 2022 to August 2025 and a Postdoctoral Researcher at Northwestern University from 2021 to 2022. His research interests include Human-Computer Interaction, Human-Robot Interaction, Wearable Computing, and human-centered AI. He leads the Human-Computer Interaction group at SCUT. He has been selected for the Shanghai Leading Talent Program (Overseas Young Talents) and the Guangzhou Innovation and Entrepreneurship Young Top Talent Program, and serves as principal investigator of a Young Scientists Fund project supported by the National Natural Science Foundation of China. He currently serves as an Associate Editor of ACM IMWUT, a guest editor for special issues of multiple international journals, and an executive committee member of the CCF Technical Committees on Pervasive Computing and Human-Computer Interaction.
-
-Contact: gaoyang2025 [AT] scut.edu.cn
+I lead the Human-Computer Interaction group at SCUT’s School of Future Technology and am a member of the [Human-Centered AI Lab](https://scuthcc.top/). My research explores how wearables can recognize everyday activities and how AI systems and robots can respond. I am the principal investigator of a Young Scientists Fund project supported by the National Natural Science Foundation of China.

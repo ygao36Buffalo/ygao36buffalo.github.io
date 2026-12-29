@@ -25,11 +25,14 @@ author_notes:
 - ''
 - 'Corresponding author'
 - 'Corresponding author'
-date: '2026-06-17'
-publishDate: '2026-06-17T00:00:00+08:00'
+date: '2026-09-27' # Opening day of IROS 2026
 publication_types:
 - paper-conference
-publication: '*2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2026)* (accepted)'
+publication: '*2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2026)*, pp. 11307–11312'
+doi: 10.1109/IROS61738.2026.11776823
+links:
+- name: IEEE Xplore
+  url: https://ieeexplore.ieee.org/document/11776823/
 tags:
 - IROS
 - Human-Robot Interaction

@@ -22,4 +22,4 @@ We are pleased to share that our paper, **Design of a Multimodal Companion Robot
 
 This work explores how multimodal companion robots can support elderly care through affective intelligence and context-aware enactments, contributing to our broader research agenda on human-robot interaction, affect-aware systems, and human-centered AI.
 
-More details will be added as the conference program and final publication information become available.
+[Published paper and citation]({{< relref "publication/multimodal-companion-robot-2026" >}})

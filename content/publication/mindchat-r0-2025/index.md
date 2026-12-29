@@ -12,8 +12,9 @@ publication_types:
 - paper-conference
 publication: '*Companion of the 2025 ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp Companion 2025)*'
 doi: 10.1145/3714394.3756244
+short_title: MindChat-R0
 awards:
-- 10th Mental Health Workshop Best Paper Honorable Mention
+- UbiComp 2025 Mental Health Workshop Honorable Mention
 abstract: MindChat-R0 is a Chinese emotionally supportive dialogue model trained through reinforcement learning with structured emotional reasoning. The work introduces an Empathetic Chain-of-Thought framework and trains the model using reward signals designed to improve empathy, fluency, coherence, and supportive responses for people facing mental health challenges.
 tags:
 - UbiComp
@@ -33,4 +34,4 @@ image:
   preview_only: false
 ---
 
-**Recognition:** 10th Mental Health Workshop Best Paper Honorable Mention
+**Recognition:** UbiComp 2025 Mental Health Workshop Honorable Mention
